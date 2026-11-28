@@ -12,7 +12,7 @@ def greet_brista():
 greet_brista()
 
 
-#2.  Function with Parameters(Accepting input)
+#2.  Function with Parameters(Accepting input).
 # adding a placeholder variable into functions
 
 def print_cup_label(customer_name):
@@ -28,7 +28,7 @@ print_cup_label("James")
 def print_label(name):
     print("Name on cup:"+ name)
 
-# Pass the data directly into the cell
+# Pass the data directly into the cell.
 print_label("John")
 print_label("Joyce")
 """This print_label function works because is completely 
@@ -39,7 +39,7 @@ def order_drink(drink, size):
     print("Dispensing "+size + " " + drink)
 order_drink("espresso", "large")
 
-# 3 Functions with Return Values (Producing Output)
+# 3 Functions with Return Values (Producing Output).
 
 cups_ordered = 3
 price_per_cup = 4.50
