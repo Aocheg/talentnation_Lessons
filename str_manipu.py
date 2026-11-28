@@ -15,7 +15,7 @@ print(cleaned)
 print(proper)
 print(order_name.strip().upper())
 
-# 2. String Slicing(Extract part of the Text)
+# 2. String Slicing(Extract part of the Text).
 
 order_1 = "Latte"
 
@@ -25,7 +25,7 @@ print(abbreviation)
 name = "Gabriel"
 print(name[:3])
 
-# 3. String Formatting(Inserting Variables)
+# 3. String Formatting(Inserting Variables).
 
 order_name = "Godson"
 drink = "Latte"
@@ -48,7 +48,7 @@ menu_display = ""
 # split the comma-seperated string into a list
 items = raw_order_list.split(",")
 
-# join the list using newline charater(\n) as the seperator
+# join the list using newline charater(\n) as the seperator.
 
 menu_display = "\n".join(items)
 
