@@ -1,6 +1,6 @@
-# Tier 4 — Conceptual Challenge: Data Translator
+# Tier 4 — Conceptual Challenge: Data Translator.
 
-## 1. Introduction
+## 1. Introduction.
 
 This exercise explains how real-world information is represented as data so that a computer can store, process, and communicate it. A computer does not interpret information in exactly the same way a human does. It works with representations and follows instructions to process them.
 
