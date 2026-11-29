@@ -1,4 +1,4 @@
-# TIER 2 — FIELD EXERCISE: ALGORITHM THINKING
+# TIER 2 — FIELD EXERCISE: ALGORITHM THINKING.
 
 ## Project: The Digital Translator
 
@@ -137,7 +137,7 @@ A customer may have enough money in their account while the ATM does not have en
 
 Therefore, a successful withdrawal should only proceed when all the necessary requirements are met.
 
-### 7. Reflection
+### 7. Reflection.
 
 This exercise taught me that an algorithm is more than a list of instructions. It must contain clear steps, decisions, conditions, and responses to possible failures.
 
