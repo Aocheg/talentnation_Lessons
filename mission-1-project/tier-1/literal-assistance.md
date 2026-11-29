@@ -1,6 +1,6 @@
-# Tier 1 --- The Literal Assistant
+# Tier 1 --- The Literal Assistant.
 
-## Project: The Digital Translator
+## Project: The Digital Translator.
 
 ### 1. Why "Make me breakfast" is not a complete instruction
 
