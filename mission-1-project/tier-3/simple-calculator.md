@@ -1,8 +1,8 @@
-# Tier 3 — Practical Exercise: Input → Processing → Output
+# Tier 3 — Practical Exercise: Input → Processing → Output.
 
-## Mission: The Simple Calculator
+## Mission: The Simple Calculator.
 
-### 1. Introduction
+### 1. Introduction.
 
 A calculator receives information from the user, performs an operation on that information, and displays a result. This can be explained using three stages:
 
