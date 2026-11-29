@@ -92,8 +92,8 @@ def add_book(books, book):
 
 # The above is a pure function because:
 
-"""It receives books and book as arguments.
-It doesn't depend on a global variable.
+"""It receives books and book as arguments
+It doesn't depend on a global variable
 books + [book] creates a new list rather than modifying the original list.
 It returns the new list without changing the caller's original list.
 """
