@@ -1,6 +1,6 @@
-# Tier 5 — Architecture Challenge: Explain the Whole System
+# Tier 5 — Architecture Challenge: Explain the Whole System.
 
-## 1. Introduction
+## 1. Introduction.
 
 An online store is a system that receives information from customers, follows programmed instructions to process that information, stores order details, and communicates results to customers.
 
