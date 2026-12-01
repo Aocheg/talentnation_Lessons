@@ -13,3 +13,15 @@ def count_even_numbers(numbers):
         if number % 2 == 0:
             count += 1
     return count 
+
+
+# EXEPTION 
+
+try:
+    number = 10
+    result = 10 / 0
+    print(result)
+
+except ZeroDivisionError:
+    print("You cannot Divide by Zero")
+print("Program Continue")
