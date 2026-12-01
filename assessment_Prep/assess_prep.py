@@ -25,3 +25,15 @@ try:
 except ZeroDivisionError:
     print("You cannot Divide by Zero")
 print("Program Continue")
+
+# when using try, except, else, and finally
+
+try:
+    number = 10
+    result = number / 2
+except ZeroDivisionError:
+    print("Cannot divide y zero")
+else:
+    print("Result", result)
+finally:
+    print("Operation Completed.")
