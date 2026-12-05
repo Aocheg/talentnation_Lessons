@@ -9,7 +9,7 @@ Use this repository for the team's implementation. Commit and push all meaningfu
 
 
 
-# Py-SECTION 1 Mission Project — The Digital Translator.
+# Py-SECTION 1 Mission Project — The Digital Translator
 
 ## Project overview
 
