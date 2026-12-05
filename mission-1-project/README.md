@@ -1,4 +1,4 @@
-# Py-SECTION 1 MISSION PROJECT — THE DIGITAL TRANSLATOR
+# Py-SECTION 1 MISSION PROJECT — THE DIGITAL.TRANSLATOR
 
 Mission: mission-03
 Squad: Solo 399
@@ -9,7 +9,7 @@ Use this repository for the team's implementation. Commit and push all meaningfu
 
 
 
-# Py-SECTION 1 Mission Project — The Digital Translator
+# Py-SECTION 1 Mission Project — The Digital Translator.
 
 ## Project overview
 
