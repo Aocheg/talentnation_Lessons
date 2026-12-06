@@ -26,7 +26,7 @@ For example, if someone types “plumber near me,” the engine must understand 
 
 Search engines are AI because they continuously learn and adapt to language and user needs.
 
-## FRAUS DETECTION.
+## FRAUS DETECTION
 - Banks and payment companies process millions of transactions every day. Some of those transactions are legitimate. Some are fraudulent. The challenge is telling the difference quickly and accurately.
 
 In Nigeria, with the growth of POS transactions, mobile transfers, and online payments, fraud detection is serious business. A customer may receive a text message from their bank saying a transaction was flagged. The bank may have blocked a suspicious transfer.
