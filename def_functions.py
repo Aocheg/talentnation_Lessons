@@ -12,7 +12,7 @@ def greet_brista():
 greet_brista()
 
 
-#2.  Function with Parameters(Accepting input).
+#2.  Function with Parameters(Accepting input)
 # adding a placeholder variable into functions
 
 def print_cup_label(customer_name):
