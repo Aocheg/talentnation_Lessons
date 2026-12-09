@@ -37,15 +37,15 @@ print(string.punctuation)
 
 # BUILDING A VALID PASSOWRD
 
-# def validate_passord(password):
-#     if validate_passord(password) >= 8:
-#         for char in password:
-#             if char in string.punctuation:
-#                 return True
-#     return False
-# is_valid = validate_passord(user_passorwd)
+def validate_password(password):
+    if validate_password(password) >= 8:
+        for char in password:
+            if char in string.punctuation:
+                return True
+    return False
+is_valid = validate_password("user_password123!")
 
-# print("Is the password Valid?", is_valid)
+print("Is the password Valid?", is_valid)
 
 
 # ADDING A KEYWAORD ARGUMENNT
