@@ -1,4 +1,4 @@
-# FOUUR CATEGORIES OF AI-SYSTEM.
+# FOUUR CATEGORIES OF AI-SYSTEM
 
 ## 1. RECOMMENDATION
 - A Recommendation system predicts what you might want to see or buy next. It does this by learning from data, suh as: 
