@@ -10,7 +10,7 @@
     - It involves patter recognition: it notice connection between users, content, and preferences.
     - It handles Variability and Incomplete Information: The system does not know what you want every moment. it makes an educated guess base on evidence.
     - It makes decision under uncertainty: from thousands of possible videos, it chooses the few most likely to be relevant.
-## 2. SEARCH ENGINES.
+## 2. SEARCH ENGINES
 - Search Engines handles retrieval tools. you type "best phone under 100k naira" and it returns links with the request typed. However behind the scenes, search engines use many AI techniques. 
 ## Search Engines Handles: 
     - Spelling errors and variations: If you type “restarant in Lekki” instead of “restaurant in Lekki,” the engine still knows what you mean.
