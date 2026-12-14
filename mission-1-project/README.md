@@ -11,7 +11,7 @@ Use this repository for the team's implementation. Commit and push all meaningfu
 
 # Py-SECTION 1 Mission Project — The Digital Translator.
 
-## Project overview.
+## Project overview
 
 The Digital Translator mission explores how computers work with information. It develops the habit of translating real-world requests into clear data, instructions, processing steps, and outputs that a computer can follow.
 
