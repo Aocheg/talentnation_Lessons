@@ -17,7 +17,7 @@ The Digital Translator mission explores how computers work with information. It 
 
 The project is organized into five tiers. The focus is on understanding and explaining computer concepts—not writing Python code for these exercises.
 
-## Mission objectives.
+## Mission objectives
 
 By completing the five tiers, this project demonstrates an understanding of:
 
