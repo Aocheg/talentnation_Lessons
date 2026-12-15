@@ -27,7 +27,7 @@ By completing the five tiers, this project demonstrates an understanding of:
 - How different kinds of information are represented as data.
 - How data, programs, instructions, processing, storage, and output work together in a simple system.
 
-## Repository structure.
+## Repository structure
 
 ```text
 digital-translator/
