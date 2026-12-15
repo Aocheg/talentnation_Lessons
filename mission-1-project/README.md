@@ -1,4 +1,4 @@
-# Py-SECTION 1 MISSION PROJECT — THE DIGITAL TRANSLATOR
+# Py-SECTION 1 MISSION PROJECT — THE DIGITAL TRANSLATOR.
 
 Mission: mission-03
 Squad: Solo 399
@@ -9,15 +9,15 @@ Use this repository for the team's implementation. Commit and push all meaningfu
 
 
 
-# Py-SECTION 1 Mission Project — The Digital Translator
+# Py-SECTION 1 Mission Project — The Digital Translator.
 
-## Project overview
+## Project overview.
 
 The Digital Translator mission explores how computers work with information. It develops the habit of translating real-world requests into clear data, instructions, processing steps, and outputs that a computer can follow.
 
 The project is organized into five tiers. The focus is on understanding and explaining computer concepts—not writing Python code for these exercises.
 
-## Mission objectives
+## Mission objectives.
 
 By completing the five tiers, this project demonstrates an understanding of:
 
@@ -27,7 +27,7 @@ By completing the five tiers, this project demonstrates an understanding of:
 - How different kinds of information are represented as data.
 - How data, programs, instructions, processing, storage, and output work together in a simple system.
 
-## Repository structure
+## Repository structure.
 
 ```text
 digital-translator/
